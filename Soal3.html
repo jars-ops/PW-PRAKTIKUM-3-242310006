@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Soal 3</title>
+  <link rel="stylesheet" href="StyleSoal3.css">
+</head>
+<body>
+
+  <table>
+    <tr>
+      <td colspan="2"><b>PERHITUNGAN FAKTORIAL dan DERET</b></td>
+    </tr>
+    <tr>
+      <td>N</td>
+      <td><input type="number" id="inputN" min="0" max="20" /></td>
+    </tr>
+    <tr>
+      <td>Faktorial</td>
+      <td><span id="outFaktorial"></span></td>
+    </tr>
+    <tr>
+      <td>Jumlah</td>
+      <td><span id="outJumlah"></span></td>
+    </tr>
+    <tr>
+      <td colspan="2">
+        <button onclick="hitung()">Submit</button>
+        <button onclick="reset()">Reset</button>
+      </td>
+    </tr>
+  </table>
+
+  <script>
+    function hitung() {
+      const n = parseInt(document.getElementById('inputN').value);
+
+      if (isNaN(n) || n < 0 || n > 20) {
+        alert("Masukkan angka antara 0 sampai 20.");
+        return;
+      }
+
+      let faktorial = 1;
+      for (let i = 2; i <= n; i++) {
+        faktorial *= i;
+      }
+
+      let jumlah = (n * (n + 1)) / 2;
+
+      document.getElementById('outFaktorial').textContent = faktorial;
+      document.getElementById('outJumlah').textContent = jumlah;
+    }
+
+    function reset() {
+      document.getElementById('inputN').value = '';
+      document.getElementById('outFaktorial').textContent = '';
+      document.getElementById('outJumlah').textContent = '';
+    }
+  </script>
+
+</body>
+</html>

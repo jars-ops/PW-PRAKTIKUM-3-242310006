@@ -1,0 +1,19 @@
+    body {
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      background-color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+    }
+    table {
+      border-collapse: collapse;
+    }
+    td {
+      border: 1px solid black;
+      padding: 6px 10px;
+    }
+    input[type="number"] {
+      width: 120px;
+    }
